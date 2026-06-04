@@ -1,0 +1,6 @@
+{
+  "name": "Math and Science Helper",
+  "description": "একটি ক্লাস সিক্স টু টেন এর গণিত ও বিজ্ঞান সহায়িকা অ্যাপ (Class 6-10 Math & Science Companion App) - এআই গৃহশিক্ষক, সূত্রাবলী এবং কুইজ প্র্যাকটিসসহ।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
